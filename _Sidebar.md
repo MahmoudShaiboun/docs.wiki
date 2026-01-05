@@ -1,1 +1,3 @@
 # HR
+* Main Information
+* Salaries
